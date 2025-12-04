@@ -1,12 +1,37 @@
 .main-header{
-    height: 60px;
-    background-color: #333;
-    color: white;
+    border-bottom: 2px solid black;
+    height: 70px;
+    justify-content: space-between;
     display: flex;
     align-items: center;
-    padding: 0 20px;
+    padding: 10px 20px;
 }
 
+.header-left {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.pfp {
+    width: 50px;
+    height: 50px;
+    border: 2px solid #000;
+    border-radius: 50%;
+    overflow: hidden;
+}
+.pfp img{
+   width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.user-infos {
+    font-size: 0.9rem;
+    line-height: 1.2;
+
+}
 .layout-container{
     display: grid;
     grid-template-columns: 250px 1fr 300px;
