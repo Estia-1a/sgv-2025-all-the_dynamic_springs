@@ -50,6 +50,16 @@ display: flex;
   display: block;
   padding: 15px;
 }
+.dropdown:hover .dropbtn {
+  background-color: #0d2185;
+}
+
+.dropdown-content a:hover {
+  background-color: #3373bc;
+  transform: scale(1.2);
+  translate: -15px;
+  transition : 0.2s;
+}
 
 
 
