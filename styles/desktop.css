@@ -1,0 +1,13 @@
+.bandeau {
+    background-color: cadetblue;
+    display: flex;
+
+}
+.photo_profil {
+    border-radius: 50%;
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    padding: 10px;
+}
+
