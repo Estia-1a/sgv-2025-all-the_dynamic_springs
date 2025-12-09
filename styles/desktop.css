@@ -10,4 +10,26 @@
     object-fit: cover;
     padding: 10px;
 }
+.header {
+    font-size: 30px;
+    padding: 10px;
+}
+
+.nomprenom {
+    align-self: center;
+}
+.dropdown {
+  position: relative;
+margin-left: auto;
+display: flex;
+}
+
+.dropbtn {
+  background-color: #3481cd;
+  color: white;
+  padding: 16px;
+  font-size: 16px;
+  border: none;
+  cursor: pointer;
+}
 
